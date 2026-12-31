@@ -1,0 +1,25 @@
+name: New Agent Request / 新 Agent 适配许愿
+description: Request support for a new AI web platform, desktop app, or CLI tool.
+labels: ["agent-request"]
+body:
+  - type: input
+    id: agent_name
+    attributes:
+      label: Agent / Tool Name
+      placeholder: "e.g. Claude Web, DeepSeek, Kimi, Cursor CLI"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform_type
+    attributes:
+      label: Type / 形态
+      options:
+        - Web App (Chrome)
+        - Desktop App (Windows)
+        - Local CLI Tool
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: How would you use it in Baton? / 使用场景

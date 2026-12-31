@@ -1,0 +1,651 @@
+{
+  "$comment": "Baton Public Static Selectors Snapshot — synced non-destructively while keeping your local enabled/port/startUrl settings.",
+  "$selectorsVersion": "2026.12.31.1",
+  "$appVersion": "1.0.40",
+  "$updatedAt": "2026-12-31T08:53:33.315Z",
+  "agents": {
+    "gemini": {
+      "enabled": true,
+      "displayName": "Gemini 网页",
+      "port": 9221,
+      "startUrl": "https://gemini.google.com/app",
+      "inputMode": "native",
+      "pageMatch": {
+        "urlIncludes": [
+          "gemini.google.com"
+        ],
+        "titleIncludes": [
+          "Gemini"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "chrome://",
+          "chrome-error://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "div[data-test-id=\"prompt-input\"][contenteditable=\"true\"]",
+          "div[aria-label=\"Ask Gemini\"][contenteditable=\"true\"]",
+          "div[aria-label=\"Enter a prompt for Gemini\"][contenteditable=\"true\"]",
+          "rich-textarea .ql-editor[contenteditable=\"true\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]",
+          "textarea"
+        ],
+        "sendButton": [
+          "button[data-test-id=\"send-button\"]",
+          "button[aria-label*=\"Send message\"]",
+          "button[aria-label*=\"Send\"]",
+          "button[aria-label*=\"发送\"]",
+          "button.send-button"
+        ],
+        "stopButton": [
+          "button[aria-label*=\"Stop response\"]",
+          "button[aria-label*=\"Stop generating\"]",
+          "button[aria-label*=\"Stop\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[data-test-id=\"stop-button\"]",
+          "button.stop-button",
+          "mat-icon[fonticon=\"stop\"]"
+        ],
+        "assistantMessages": [
+          "section[data-test-id=\"model-response\"]",
+          "model-response .markdown",
+          "model-response message-content",
+          "model-response",
+          "[data-message-author-role=\"model\"]"
+        ],
+        "messageContainer": [
+          "div[data-testid=\"chat-split-transcript-column\"]",
+          "infinite-scroller[data-test-id=\"chat-history-container\"]",
+          "infinite-scroller.chat-history",
+          "main"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 20000,
+        "replyTimeoutMs": 1800000,
+        "stableDurationMs": 2000,
+        "pollIntervalMs": 300
+      }
+    },
+    "gemini-desktop": {
+      "enabled": true,
+      "displayName": "Gemini 桌面版",
+      "port": 0,
+      "inputMode": "native",
+      "pageMatch": {
+        "titleEquals": [
+          "Gemini",
+          "Google Gemini"
+        ],
+        "titleIncludes": [
+          "Gemini"
+        ],
+        "urlIncludes": [
+          "gemini.google.com"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "div[data-test-id=\"prompt-input\"][contenteditable=\"true\"]",
+          "div[aria-label=\"Enter a prompt for Gemini\"][contenteditable=\"true\"]",
+          "rich-textarea .ql-editor[contenteditable=\"true\"]"
+        ],
+        "sendButton": [
+          "button[data-test-id=\"send-button\"]",
+          "button[aria-label*=\"Send\"]"
+        ],
+        "stopButton": [
+          "button[aria-label*=\"Stop\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[data-test-id=\"stop-button\"]"
+        ],
+        "assistantMessages": [
+          "[id^=\"model-response-message-content\"]",
+          "section[data-test-id=\"model-response\"]"
+        ],
+        "messageContainer": [
+          "main"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 25000,
+        "replyTimeoutMs": 1800000,
+        "stableDurationMs": 2000,
+        "pollIntervalMs": 650
+      }
+    },
+    "workbuddy": {
+      "enabled": true,
+      "displayName": "WorkBuddy 国际版",
+      "port": 9228,
+      "pageMatch": {
+        "titleEquals": [
+          "WorkBuddy",
+          "WorkBuddyAI",
+          "WorkBuddy AI"
+        ],
+        "titleIncludes": [
+          "WorkBuddy"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "div[contenteditable=\"true\"][role=\"textbox\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]",
+          "textarea[placeholder]",
+          "textarea",
+          "[contenteditable=\"true\"]"
+        ],
+        "sendButton": [
+          "button.cr-send-button:not(.cr-send-button--stop)",
+          "button[aria-label*=\"Send\"]",
+          "button[aria-label*=\"发送\"]",
+          "button[data-testid*=\"send\"]",
+          "button[title*=\"发送\"]",
+          "button[title*=\"Send\"]",
+          "button[type=\"submit\"]"
+        ],
+        "stopButton": [
+          ".cr-send-button--stop",
+          ".cr-send-button--sending",
+          ".cr-agent--processing",
+          ".cr-agent__processing-status",
+          "button[data-testid*=\"stop\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[aria-label*=\"Stop\"]",
+          "button[title*=\"停止\"]",
+          "button[title*=\"Stop\"]"
+        ],
+        "assistantMessages": [
+          ".cr-agent",
+          ".cr-agent .cr-markdown",
+          ".cr-agent .cr-agent__content",
+          ".cr-agent__body",
+          ".cr-markdown",
+          "[data-role=\"assistant\"]",
+          "[data-message-role=\"assistant\"]"
+        ],
+        "messageContainer": [
+          ".cr-message-list__content",
+          ".cr-message-list",
+          "main"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 20000,
+        "replyTimeoutMs": 1200000,
+        "stableDurationMs": 2500,
+        "pollIntervalMs": 300
+      }
+    },
+    "workbuddy-cn": {
+      "enabled": false,
+      "displayName": "WorkBuddy 国内版",
+      "port": 9229,
+      "pageMatch": {
+        "titleEquals": [
+          "WorkBuddy"
+        ],
+        "titleIncludes": [
+          "WorkBuddy"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "div[contenteditable=\"true\"][role=\"textbox\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]",
+          "textarea[placeholder]",
+          "textarea",
+          "[contenteditable=\"true\"]"
+        ],
+        "sendButton": [
+          "button.cr-send-button:not(.cr-send-button--stop)",
+          "button[aria-label*=\"发送\"]",
+          "button[aria-label*=\"Send\"]",
+          "button[data-testid*=\"send\"]",
+          "button[title*=\"发送\"]",
+          "button[title*=\"Send\"]",
+          "button[type=\"submit\"]"
+        ],
+        "stopButton": [
+          ".cr-send-button--stop",
+          ".cr-send-button--sending",
+          ".cr-agent--processing",
+          ".cr-agent__processing-status",
+          "button[data-testid*=\"stop\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[aria-label*=\"Stop\"]",
+          "button[title*=\"停止\"]",
+          "button[title*=\"Stop\"]"
+        ],
+        "assistantMessages": [
+          ".cr-agent",
+          ".cr-agent .cr-markdown",
+          ".cr-agent .cr-agent__content",
+          ".cr-agent__body",
+          ".cr-markdown",
+          "[data-role=\"assistant\"]",
+          "[data-message-role=\"assistant\"]"
+        ],
+        "messageContainer": [
+          ".cr-message-list__content",
+          ".cr-message-list",
+          "main"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 20000,
+        "replyTimeoutMs": 1200000,
+        "stableDurationMs": 2500,
+        "pollIntervalMs": 300
+      }
+    },
+    "antigravity": {
+      "enabled": true,
+      "displayName": "Antigravity",
+      "port": 9223,
+      "pageMatch": {
+        "titleEquals": [
+          "Antigravity"
+        ],
+        "titleIncludes": [
+          "Antigravity"
+        ],
+        "urlStartsWith": [
+          "http://127.0.0.1:",
+          "http://localhost:"
+        ],
+        "excludeUrlPrefixes": [
+          "data:",
+          "devtools://",
+          "chrome-extension://",
+          "about:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "div[aria-label=\"Message input\"][contenteditable=\"true\"]",
+          "[contenteditable=\"true\"][role=\"combobox\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]",
+          "[contenteditable=\"true\"]",
+          "textarea"
+        ],
+        "sendButton": [
+          "button[data-testid*=\"send\"]",
+          "button[aria-label*=\"Send\"]",
+          "button[aria-label*=\"发送\"]",
+          "button[title*=\"Send\"]",
+          "button[title*=\"发送\"]",
+          "button[type=\"submit\"]"
+        ],
+        "stopButton": [
+          "button[data-testid*=\"stop\"]",
+          "button[data-testid*=\"cancel\"]",
+          "button[aria-label*=\"Stop\"]",
+          "button[aria-label*=\"Cancel\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[title*=\"Stop\"]",
+          "button[title*=\"Cancel\"]",
+          "button[title*=\"停止\"]"
+        ],
+        "assistantMessages": [
+          "[data-testid=\"agent-response\"]",
+          "[data-testid=\"planner-response-text\"]",
+          "[data-role=\"assistant\"]",
+          "[data-message-role=\"assistant\"]",
+          ".markdown-body",
+          ".prose"
+        ],
+        "messageContainer": [
+          "[data-testid=\"agent-response\"]",
+          "[data-testid=\"user-message\"]",
+          "main"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 20000,
+        "replyTimeoutMs": 1200000,
+        "stableDurationMs": 2500,
+        "pollIntervalMs": 300
+      }
+    },
+    "muse": {
+      "enabled": true,
+      "displayName": "Muse 网页",
+      "port": 9221,
+      "startUrl": "https://muse.ai/thread/new",
+      "inputMode": "native",
+      "pageMatch": {
+        "urlIncludes": [
+          "muse"
+        ],
+        "titleIncludes": [
+          "Muse"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "chrome://",
+          "chrome-error://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "textarea[placeholder=\"消息\"]",
+          "textarea[aria-label=\"消息\"]",
+          "textarea[placeholder]",
+          "div[contenteditable=\"true\"][role=\"textbox\"]",
+          "[contenteditable=\"true\"][data-lexical-editor=\"true\"]",
+          "textarea",
+          "[contenteditable=\"true\"]"
+        ],
+        "sendButton": [
+          "button[aria-label*=\"Send\"]",
+          "button[aria-label*=\"发送\"]",
+          "button[data-testid*=\"send\"]",
+          "button[type=\"submit\"]"
+        ],
+        "stopButton": [
+          "button[aria-label*=\"Stop\"]",
+          "button[aria-label*=\"Cancel\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[data-testid*=\"stop\"]",
+          "[aria-busy=\"true\"]"
+        ],
+        "assistantMessages": [
+          ".prose",
+          "[data-message-author-role=\"assistant\"]",
+          "[data-role=\"assistant\"]",
+          "[data-testid*=\"assistant\"]",
+          "[data-testid*=\"response\"]",
+          ".markdown",
+          "article"
+        ],
+        "messageContainer": [
+          "[role=\"log\"]",
+          "main",
+          "[role=\"main\"]"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 45000,
+        "replyTimeoutMs": 1800000,
+        "stableDurationMs": 2500,
+        "pollIntervalMs": 300
+      }
+    },
+    "chatgpt": {
+      "enabled": true,
+      "displayName": "ChatGPT 网页",
+      "port": 9221,
+      "startUrl": "https://chatgpt.com/",
+      "inputMode": "native",
+      "pageMatch": {
+        "urlIncludes": [
+          "chatgpt.com",
+          "chat.openai.com"
+        ],
+        "titleIncludes": [
+          "ChatGPT"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "chrome://",
+          "chrome-error://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "div[data-composer-markdown][contenteditable=\"true\"]",
+          "div.ProseMirror[contenteditable=\"true\"][role=\"textbox\"]",
+          "div#prompt-textarea[contenteditable=\"true\"]",
+          "#prompt-textarea",
+          "textarea[name=\"prompt-textarea\"]",
+          "div[aria-label*=\"ChatGPT\"][contenteditable=\"true\"]",
+          "div[aria-label*=\"询问\"][contenteditable=\"true\"]",
+          "div[aria-label*=\"Ask\"][contenteditable=\"true\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]",
+          "form [contenteditable=\"true\"]",
+          "textarea"
+        ],
+        "sendButton": [
+          "button[data-testid=\"send-button\"]",
+          "button[aria-label*=\"Send prompt\"]",
+          "button[aria-label*=\"Send\"]",
+          "button[aria-label*=\"发送\"]",
+          "button[data-composer-primary-action]:not([data-composer-voice-start=\"true\"])"
+        ],
+        "stopButton": [
+          "button[data-testid=\"stop-button\"]",
+          "button[aria-label*=\"Stop streaming\"]",
+          "button[aria-label*=\"Stop generating\"]",
+          "button[aria-label*=\"停止\"]",
+          ".result-streaming"
+        ],
+        "assistantMessages": [
+          "[data-markdown-text-style=\"assistant-message\"]",
+          "[data-response-body]",
+          "[data-chatgpt-assistant-response]",
+          "[data-message-author-role=\"assistant\"] .markdown",
+          "[data-message-author-role=\"assistant\"]",
+          "article[data-testid^=\"conversation-turn-\"] [data-message-author-role=\"assistant\"]"
+        ],
+        "messageContainer": [
+          "[data-turn-transcript=\"live\"]",
+          "main"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 20000,
+        "replyTimeoutMs": 1800000,
+        "stableDurationMs": 2000,
+        "pollIntervalMs": 300
+      }
+    },
+    "chatgpt-desktop": {
+      "enabled": true,
+      "displayName": "ChatGPT 桌面版",
+      "port": 9230,
+      "inputMode": "cdp",
+      "pageMatch": {
+        "urlStartsWith": [
+          "app://-/index.html"
+        ],
+        "urlIncludes": [
+          "app://"
+        ],
+        "titleIncludes": [
+          "ChatGPT",
+          "Codex"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "chrome://",
+          "chrome-error://",
+          "data:",
+          "https://chatgpt.com/api/auth"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "[data-codex-composer=\"true\"][contenteditable=\"true\"]",
+          ".ProseMirror[data-composer-markdown][contenteditable=\"true\"]",
+          "div.ProseMirror[role=\"textbox\"][contenteditable=\"true\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]"
+        ],
+        "sendButton": [
+          "button[aria-label=\"Send\"]",
+          "button[aria-label=\"Send message\"]",
+          "button[aria-label=\"发送\"]"
+        ],
+        "stopButton": [
+          "button[aria-label=\"Stop\"]",
+          "button[aria-label*=\"Stop streaming\"]",
+          "button[aria-label*=\"Stop generating\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[data-testid=\"stop-button\"]"
+        ],
+        "assistantMessages": [
+          "[data-transcript-key=\"assistant-item\"] [data-markdown-text-style=\"assistant-message\"]",
+          "[data-turn-response=\"answer\"] [data-markdown-text-style=\"assistant-message\"]",
+          "[data-markdown-text-style=\"assistant-message\"]"
+        ],
+        "messageContainer": [
+          "[data-thread-find-target=\"conversation\"]",
+          "[aria-label=\"Conversation\"][role=\"region\"]"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 25000,
+        "replyTimeoutMs": 1800000,
+        "stableDurationMs": 1800,
+        "pollIntervalMs": 300
+      }
+    },
+    "grok": {
+      "enabled": true,
+      "displayName": "Grok Bot",
+      "port": 9226,
+      "pageMatch": {
+        "titleEquals": [
+          "Grok Bot"
+        ],
+        "titleIncludes": [
+          "Grok"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "div.sand-prompt-field[contenteditable=\"true\"]",
+          ".sand-prompt-field[contenteditable=\"true\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"][aria-label=\"提示词\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]",
+          "textarea"
+        ],
+        "sendButton": [
+          "button[aria-label*=\"发送\"]",
+          "button[aria-label*=\"Send\"]",
+          "button[data-testid*=\"send\"]",
+          "button[type=\"submit\"]"
+        ],
+        "stopButton": [
+          "button[aria-label*=\"停止\"]",
+          "button[aria-label*=\"取消\"]",
+          "button[aria-label*=\"Stop\"]",
+          "button[aria-label*=\"Cancel\"]",
+          "button[data-testid*=\"stop\"]",
+          "[aria-busy=\"true\"]"
+        ],
+        "assistantMessages": [
+          ".sand-message",
+          "[data-message-block=\"true\"] .sand-message",
+          "[data-message-block=\"true\"]"
+        ],
+        "messageContainer": [
+          "[data-message-block=\"true\"]",
+          "main"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 20000,
+        "replyTimeoutMs": 1800000,
+        "stableDurationMs": 2500,
+        "pollIntervalMs": 300
+      }
+    },
+    "doubaowork": {
+      "enabled": true,
+      "displayName": "豆包工作",
+      "port": 9227,
+      "inputMode": "cdp",
+      "pageMatch": {
+        "urlIncludes": [
+          "doubaowork-chat"
+        ],
+        "titleIncludes": [
+          "豆包工作",
+          "DoubaoWork"
+        ],
+        "excludeUrlPrefixes": [
+          "devtools://",
+          "chrome-extension://",
+          "chrome-error://",
+          "data:"
+        ]
+      },
+      "selectors": {
+        "input": [
+          "[data-testid=\"chat_input_input\"] .ProseMirror[contenteditable=\"true\"]",
+          "[data-testid=\"chat_input_input\"] [contenteditable=\"true\"]",
+          ".ProseMirror[contenteditable=\"true\"]",
+          "[contenteditable=\"true\"][role=\"textbox\"]"
+        ],
+        "sendButton": [
+          "button[data-testid=\"chat_input_send_button\"]",
+          "button[aria-label*=\"发送\"]",
+          "button[aria-label*=\"Send\"]"
+        ],
+        "stopButton": [
+          "[data-testid=\"chat_input_local_break_button\"]",
+          "[data-testid=\"chat_input_stop_button\"]",
+          "button[data-testid*=\"stop\"]",
+          "button[aria-label*=\"停止\"]",
+          "button[aria-label*=\"中断\"]"
+        ],
+        "assistantMessages": [
+          "[data-testid=\"receive_message\"] [data-testid=\"message_text_content\"]",
+          "[data-testid=\"receive_message\"] .md-box-root",
+          "[data-testid=\"receive_message\"]"
+        ],
+        "messageContainer": [
+          "[data-testid=\"message-list\"]",
+          "[data-testid=\"chat-route-layout\"]"
+        ]
+      },
+      "submitMethod": "enter",
+      "timing": {
+        "generationStartTimeoutMs": 25000,
+        "replyTimeoutMs": 1800000,
+        "stableDurationMs": 2000,
+        "pollIntervalMs": 300
+      }
+    }
+  }
+}

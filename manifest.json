@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "1.0.40",
+  "publishedAt": "2026-12-31T08:53:33.310Z",
+  "releaseName": "Baton v1.0.40",
+  "releaseUrl": "https://github.com/wuhanwhite1979/baton-releases/releases/tag/v1.0.40",
+  "downloadUrl": "https://github.com/wuhanwhite1979/baton-releases/releases/download/v1.0.40/baton-win64-portable-v1.0.40.zip",
+  "selectorsUrl": "https://raw.githubusercontent.com/wuhanwhite1979/baton-releases/main/selectors.json",
+  "telemetryUrl": "",
+  "releaseNotes": {
+    "zh-CN": "- 新增多 Agent 群聊互评 PK 模式与输入框连续 @ 多成员支持\n- 新增静态站内公告、社区订阅入口与静态 selectors.json 免重装热更新\n- 新增透明可关闭的匿名活跃计数开关（零 IP / 零硬件指纹 / 零聊天记录）\n- 跨版本升级自动保留历史会话、图片附件与模型偏好",
+    "zh-TW": "- 新增多 Agent 群聊互評 PK 模式與輸入框連續 @ 多成員支援\n- 新增靜態站內公告、社群訂閱入口與靜態 selectors.json 免重裝熱更新\n- 新增透明可關閉的匿名活躍計數開關（零 IP / 零硬體指紋 / 零對話記錄）\n- 跨版本升級自動保留歷史對話、圖片附件與模型偏好",
+    "en": "- Multi-Agent Group Chat PK mode & multi-@ mentions in composer\n- In-app announcements, community hub & zero-reinstall static selectors.json hot-updates\n- Transparent, opt-out anonymous active count toggle (zero IP, zero hardware ID, zero chats)\n- Seamless upgrades preserving all local sessions, media & model preferences"
+  },
+  "announcement": {
+    "id": "ann-v1.0.40-launch",
+    "level": "info",
+    "title": {
+      "zh-CN": "欢迎使用 Baton 免费版 · 多 AI 群聊 PK 已上线",
+      "zh-TW": "歡迎使用 Baton 免費版 · 多 AI 群聊 PK 已上線",
+      "en": "Welcome to Baton Free · Multi-Agent Group Chat PK is live"
+    },
+    "message": {
+      "zh-CN": "在输入框连续 @ 多个 AI 即可展开多轮互评修改。点右侧按钮订阅 Release 通知，网站改版时第一时间收到热更修复。",
+      "zh-TW": "在輸入框連續 @ 多個 AI 即可展開多輪互評修改。點右側按鈕訂閱 Release 通知，網站改版時第一時間收到熱更修復。",
+      "en": "Mention multiple AIs to debate and refine ideas across rounds. Subscribe to Releases to get instant adapter updates."
+    },
+    "ctaLabel": {
+      "zh-CN": "加入社区 / 订阅更新",
+      "zh-TW": "加入社群 / 訂閱更新",
+      "en": "Join & Subscribe"
+    },
+    "ctaUrl": "https://github.com/wuhanwhite1979/baton-releases/discussions",
+    "minVersion": "1.0.0",
+    "maxVersion": "1.9.99",
+    "expiresAt": "2027-12-31T00:00:00Z",
+    "dismissible": true
+  },
+  "community": {
+    "githubUrl": "https://github.com/wuhanwhite1979/baton-releases",
+    "releasesUrl": "https://github.com/wuhanwhite1979/baton-releases/releases",
+    "discussionsUrl": "https://github.com/wuhanwhite1979/baton-releases/discussions",
+    "issuesUrl": "https://github.com/wuhanwhite1979/baton-releases/issues",
+    "subscribeUrl": "https://github.com/wuhanwhite1979/baton-releases/releases",
+    "discordUrl": "",
+    "xUrl": "",
+    "wechatQrUrl": ""
+  }
+}

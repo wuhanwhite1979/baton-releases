@@ -1,0 +1,23 @@
+{
+  "$comment": "Copy any entry into your local Baton config/cli-agents.json (Settings -> CLI Agents)",
+  "agents": {
+    "codex": {
+      "enabled": true,
+      "displayName": "Codex CLI",
+      "command": "codex",
+      "args": ["exec", "--skip-git-repo-check", "--color", "never", "--sandbox", "workspace-write", "-"],
+      "promptMode": "stdin",
+      "outputFormat": "text",
+      "timeoutMs": 600000
+    },
+    "claude": {
+      "enabled": false,
+      "displayName": "Claude Code",
+      "command": "claude",
+      "args": ["-p"],
+      "promptMode": "stdin",
+      "outputFormat": "text",
+      "timeoutMs": 600000
+    }
+  }
+}

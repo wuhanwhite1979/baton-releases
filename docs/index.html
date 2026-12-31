@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Baton — Local Multi-AI Agent Workspace (Free Download)</title>
+  <meta name="description" content="Coordinate Gemini, ChatGPT, WorkBuddy, Antigravity, DoubaoWork & Codex CLI in one 100% local multi-agent workspace. Free for personal use." />
+  <style>
+    :root {
+      --bg: #121212; --surface: #1b1b1c; --surface-2: #242426;
+      --border: rgba(255,255,255,0.09); --text: #ececec; --muted: #a1a1aa;
+      --accent: #10b981; --accent-soft: rgba(16,185,129,0.14);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Roboto, sans-serif; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 48px 20px 72px; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 12.5px; font-weight: 600; border: 1px solid rgba(16,185,129,0.3); }
+    h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.18; letter-spacing: -0.02em; margin: 16px 0 12px; }
+    .lead { color: var(--muted); font-size: 16.5px; max-width: 700px; margin: 0 0 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 14px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 14.5px; text-decoration: none; border: 1px solid var(--border); transition: transform 120ms ease, background 120ms ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-pri { background: var(--accent); color: #06281c; border-color: transparent; }
+    .btn-sec { background: var(--surface-2); color: var(--text); }
+    .meta { font-size: 12.5px; color: var(--muted); margin-bottom: 36px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 32px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+    .card h2, .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 13.5px; }
+    .sub-box { background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(59,130,246,0.08)); border: 1px solid rgba(16,185,129,0.28); border-radius: 16px; padding: 24px; margin: 28px 0; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    .step { background: rgba(0,0,0,0.24); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 13px; color: var(--text); }
+    .step b { color: var(--accent); }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+    footer a { color: var(--text); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">● Baton v1.0.40 · 个人永久免费 · 100% 本地运行</span>
+    <h1>把你所有的 AI 放进同一个本地群聊与指挥台</h1>
+    <p class="lead">
+      无需额外 API 费用，直接调度本机的 Gemini、ChatGPT、WorkBuddy、Antigravity、豆包工作、Muse、Grok 与 Codex CLI。支持<strong>总控自动派单</strong>与<strong>多 AI 群聊互评 PK</strong>，所有对话与账号 100% 留在本机。
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-pri" href="https://github.com/wuhanwhite1979/baton-releases/releases/latest">⬇ 免费下载 Windows 便携版 (v1.0.40)</a>
+      <a class="btn btn-sec" href="https://github.com/wuhanwhite1979/baton-releases/releases" target="_blank" rel="noopener">🔔 $0 免费订阅新版与适配修复</a>
+      <a class="btn btn-sec" href="https://github.com/wuhanwhite1979/baton-releases/discussions" target="_blank" rel="noopener">💬 进入社区讨论</a>
+    </div>
+    <p class="meta">Windows 10/11 免安装解压即用 · 跨版本自动保留历史会话 · 支持免重装静态选择器热更新</p>
+
+    <section class="grid">
+      <article class="card">
+        <h3>多 AI 群聊互评 PK</h3>
+        <p>输入框直接连续 <code>@workbuddy @doubaowork</code>，让多个 AI 像群友一样互读最新回复、互相挑刺并多轮改稿。</p>
+      </article>
+      <article class="card">
+        <h3>总控自动接力调度</h3>
+        <p>指定任意 AI 担任总控，自动拆解任务、派发给本地编程/桌面端执行、汇总进度并在关键节点等你拍板。</p>
+      </article>
+      <article class="card">
+        <h3>网页改版秒级热更新</h3>
+        <p>各家 AI 网站频繁改版？Baton 内置静态 <code>selectors.json</code> 热同步，一键拉取最新适配规则，保留你的全部本机设置。</p>
+      </article>
+    </section>
+
+    <section class="sub-box">
+      <h2 style="margin:0 0 6px;font-size:18px;">🔔 不想失联？3 步开启 $0 永久免费更新邮件提醒</h2>
+      <p style="margin:0;color:var(--muted);font-size:13.5px;">Baton 不强制注册登录。开启 GitHub 原生 Release 订阅后，每次发新版或修复网站改版失效时，GitHub 会免费把更新日志发到你的邮箱：</p>
+      <div class="steps">
+        <div class="step"><b>第 1 步</b>：打开 <a href="https://github.com/wuhanwhite1979/baton-releases" style="color:#fff">GitHub 发布库</a> 并点右上角 <b>Watch</b></div>
+        <div class="step"><b>第 2 步</b>：在下拉菜单中点击 <b>Custom</b></div>
+        <div class="step"><b>第 3 步</b>：勾选 <b>Releases</b> 并点击 <b>Apply</b> 即可</div>
+      </div>
+      <div class="cta-row" style="margin-bottom:0">
+        <a class="btn btn-pri" href="https://github.com/wuhanwhite1979/baton-releases" target="_blank" rel="noopener">前往 GitHub 点 Watch / Star →</a>
+        
+        
+        <a class="btn btn-sec" href="https://github.com/wuhanwhite1979/baton-releases/issues/new/choose" target="_blank" rel="noopener">提交新 Agent 许愿 / 反馈适配问题</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>Baton · 100% Local Privacy · Zero Chat/Prompt Upload</span>
+      <span><a href="https://github.com/wuhanwhite1979/baton-releases">GitHub</a> · <a href="https://github.com/wuhanwhite1979/baton-releases/releases">Releases</a> · <a href="https://github.com/wuhanwhite1979/baton-releases/discussions">Discussions</a> · <a href="https://github.com/wuhanwhite1979/baton-releases/issues">Issues</a></span>
+    </footer>
+  </main>
+</body>
+</html>

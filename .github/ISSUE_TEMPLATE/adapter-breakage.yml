@@ -1,0 +1,35 @@
+name: Adapter Breakage / 网站或客户端适配失效
+description: Report when an AI web page or desktop app redesigned its UI and Baton cannot send or read replies.
+labels: ["adapter-fix"]
+body:
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Affected Agent / 受影响的 Agent
+      options:
+        - Gemini Web
+        - Gemini Desktop
+        - ChatGPT Web
+        - ChatGPT Desktop
+        - WorkBuddy
+        - Antigravity
+        - DoubaoWork
+        - Muse Web
+        - Grok Bot
+        - CLI Agent
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Baton Version / 当前版本号
+      placeholder: "e.g. v1.0.40"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened? / 故障现象与报错信息
+      placeholder: Please attach error message or click Settings -> General -> Export Diagnostics (contains no chats or cookies).
+    validations:
+      required: true
