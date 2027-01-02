@@ -23,7 +23,7 @@ body:
     id: version
     attributes:
       label: Baton Version / 当前版本号
-      placeholder: "e.g. v1.0.41"
+      placeholder: "e.g. v1.0.42"
     validations:
       required: true
   - type: textarea

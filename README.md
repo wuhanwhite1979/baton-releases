@@ -4,7 +4,7 @@
 >
 > Coordinate your own **Gemini, ChatGPT, WorkBuddy, Antigravity, Muse, Grok Bot, DoubaoWork, and Codex/Claude CLI** side-by-side in one clean local workspace — in **Orchestrator Mode** or **Multi-Agent Group Chat PK Mode**.
 
-[⬇️ Download Latest Windows Portable (v1.0.41)](https://github.com/wuhanwhite1979/baton-releases/releases/latest) · [🌐 Download & Subscribe Page](https://wuhanwhite1979.github.io/baton-releases/) · [💬 Community Discussions](https://github.com/wuhanwhite1979/baton-releases/discussions) · [🐛 Report Adapter Issue](https://github.com/wuhanwhite1979/baton-releases/issues)
+[⬇️ Download Latest Windows Portable (v1.0.42)](https://github.com/wuhanwhite1979/baton-releases/releases/latest) · [🌐 Download & Subscribe Page](https://wuhanwhite1979.github.io/baton-releases/) · [💬 Community Discussions](https://github.com/wuhanwhite1979/baton-releases/discussions) · [🐛 Report Adapter Issue](https://github.com/wuhanwhite1979/baton-releases/issues)
 
 ---
 
@@ -38,7 +38,7 @@ You can also join our community channels for high-signal multi-AI prompts, adapt
 
 ## Quick Start (Windows 10 / 11)
 
-1. Download `baton-win64-portable-v1.0.41.zip` from **[Releases](https://github.com/wuhanwhite1979/baton-releases/releases/latest)**.
+1. Download `baton-win64-portable-v1.0.42.zip` from **[Releases](https://github.com/wuhanwhite1979/baton-releases/releases/latest)**.
 2. Extract to any folder (do not run directly inside the zip).
 3. Double-click **`一键启动Baton.bat`** — your browser opens the Baton console automatically.
 4. Click **Settings → Agents & Connections** to connect your Main Chrome or launch your local AI apps.

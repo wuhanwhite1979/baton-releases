@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.41",
-  "publishedAt": "2026-12-31T14:13:33.271Z",
-  "releaseName": "Baton v1.0.41",
-  "releaseUrl": "https://github.com/wuhanwhite1979/baton-releases/releases/tag/v1.0.41",
-  "downloadUrl": "https://github.com/wuhanwhite1979/baton-releases/releases/download/v1.0.41/baton-win64-portable-v1.0.41.zip",
+  "latestVersion": "1.0.42",
+  "publishedAt": "2027-01-02T03:11:48.308Z",
+  "releaseName": "Baton v1.0.42",
+  "releaseUrl": "https://github.com/wuhanwhite1979/baton-releases/releases/tag/v1.0.42",
+  "downloadUrl": "https://github.com/wuhanwhite1979/baton-releases/releases/download/v1.0.42/baton-win64-portable-v1.0.42.zip",
   "selectorsUrl": "https://baton-api.minicastai.com/v1/selectors.json",
   "telemetryUrl": "https://baton-api.minicastai.com/v1/ping",
   "releaseNotes": {
-    "zh-CN": "- 新增多 Agent 群聊互评 PK 模式与输入框连续 @ 多成员支持\n- 新增静态站内公告、社区订阅入口与静态 selectors.json 免重装热更新\n- 新增透明可关闭的匿名活跃计数开关（零 IP / 零硬件指纹 / 零聊天记录）\n- 跨版本升级自动保留历史会话、图片附件与模型偏好",
-    "zh-TW": "- 新增多 Agent 群聊互評 PK 模式與輸入框連續 @ 多成員支援\n- 新增靜態站內公告、社群訂閱入口與靜態 selectors.json 免重裝熱更新\n- 新增透明可關閉的匿名活躍計數開關（零 IP / 零硬體指紋 / 零對話記錄）\n- 跨版本升級自動保留歷史對話、圖片附件與模型偏好",
-    "en": "- Multi-Agent Group Chat PK mode & multi-@ mentions in composer\n- In-app announcements, community hub & zero-reinstall static selectors.json hot-updates\n- Transparent, opt-out anonymous active count toggle (zero IP, zero hardware ID, zero chats)\n- Seamless upgrades preserving all local sessions, media & model preferences"
+    "zh-CN": "- 新增无黑框后台启动与 Windows 系统托盘常驻（双击开控制台、右键优雅退出）\n- 新增开始菜单自动注册（按 Win 键输入 baton 即可快速搜索启动，升级自动刷新指向）与开机静默自启\n- 修复 Gemini 网页版思考强度切换失效，并统一修复 Gemini / ChatGPT / Muse 全网页端切完自动回切 Baton 标签页\n- 修复 ChatGPT 桌面版隐藏旧会话串台、Reconnecting 进度显示、turn-error 报错秒级透传与新会话卡顿\n- 跨版本升级自动保留历史会话、图片附件与模型偏好",
+    "zh-TW": "- 新增無黑框背景啟動與 Windows 系統匣常駐（雙擊開控制台、右鍵安全結束）\n- 新增開始功能表自動註冊（按 Win 鍵輸入 baton 即可快速搜尋啟動，升級自動更新指向）與開機靜默自啟\n- 修復 Gemini 網頁版思考強度切換失效，並統一修復 Gemini / ChatGPT / Muse 全網頁端切完自動回切 Baton 分頁\n- 修復 ChatGPT 桌面版隱藏舊對話串台、Reconnecting 進度顯示、turn-error 報錯秒級透傳與新對話卡頓\n- 跨版本升級自動保留歷史對話、圖片附件與模型偏好",
+    "en": "- Zero-console background launch with Windows System Tray icon (double-click to open console, right-click to exit cleanly)\n- Automatic Start Menu shortcut registration (press Win and type \"baton\" to launch; auto-updates on upgrade) + optional silent startup\n- Fixed Gemini Web thinking-level switching and unified auto-return to Baton console tab across all web agents (Gemini, ChatGPT, Muse)\n- Fixed ChatGPT Desktop hidden-thread isolation, Reconnecting progress reporting, instant turn-error fail-fast & fast New Chat\n- Seamless upgrades preserving all local sessions, media & model preferences"
   },
   "announcement": {
-    "id": "ann-v1.0.41-launch",
+    "id": "ann-v1.0.42-launch",
     "level": "info",
     "title": {
-      "zh-CN": "欢迎使用 Baton 免费版 · 多 AI 群聊 PK 已上线",
-      "zh-TW": "歡迎使用 Baton 免費版 · 多 AI 群聊 PK 已上線",
-      "en": "Welcome to Baton Free · Multi-Agent Group Chat PK is live"
+      "zh-CN": "Baton v1.0.42 已上线 · 无黑框托盘 + 开始菜单秒搜",
+      "zh-TW": "Baton v1.0.42 已上線 · 無黑框系統匣 + 開始功能表秒搜",
+      "en": "Baton v1.0.42 is live · Zero-Console Tray & Start Menu Launch"
     },
     "message": {
-      "zh-CN": "在输入框连续 @ 多个 AI 即可展开多轮互评修改。点右侧按钮订阅 Release 通知，网站改版时第一时间收到热更修复。",
-      "zh-TW": "在輸入框連續 @ 多個 AI 即可展開多輪互評修改。點右側按鈕訂閱 Release 通知，網站改版時第一時間收到熱更修復。",
-      "en": "Mention multiple AIs to debate and refine ideas across rounds. Subscribe to Releases to get instant adapter updates."
+      "zh-CN": "告别命令行黑框！现在双击无黑框驻留系统托盘，按 Win 键输入 baton 即可快速启动，并已修复 Gemini 网页思考强度与 ChatGPT 桌面版回复获取。",
+      "zh-TW": "告別命令列黑框！現在雙擊無黑框駐留系統匣，按 Win 鍵輸入 baton 即可快速啟動，並已修復 Gemini 網頁思考強度與 ChatGPT 桌面版回覆擷取。",
+      "en": "No more black console windows! Baton now runs in the Windows System Tray, registers in Start Menu search, and includes Gemini Web & ChatGPT Desktop fixes."
     },
     "ctaLabel": {
       "zh-CN": "加入社区 / 订阅更新",
